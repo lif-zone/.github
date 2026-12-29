@@ -1,4 +1,5 @@
-<h1 align="center">Run apps straight from <a href="https://lif.net/?webapp=github:lif-zone/lif-basic">GitHub</a></h1>
+<h1 align="center"><a href="https://lif.net">LIF</a>:
+  Run apps straight from <a href="https://lif.net/?webapp=github:lif-zone/lif-basic">GitHub</a></h1>
 
 <p align="center">
   <a href="https://lif.net">
